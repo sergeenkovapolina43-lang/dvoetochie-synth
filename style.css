@@ -521,7 +521,7 @@ body {
 
 .masthead { margin: 0; }
 .header-controls { display: flex; align-items: center; justify-content: flex-end; gap: clamp(9px, 2vw, 22px); }
-.masthead h1 { font-size: clamp(1.5rem, 3.6vw, 3.1rem); }
+.masthead h1 { font-size: clamp(1.2rem, 2.6vw, 2.2rem); }
 .scenes { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
 .auto-scenes[aria-pressed="true"] { background: #f5caaf; border-color: #b97e6e; }
 .step {
